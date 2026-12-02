@@ -1,5 +1,9 @@
 I'm Vinayak, a computer science student at PCCoE in Pune, graduating in 2027. Most of my recent work is on web backends in TypeScript, Go, and Python.
 
+When I come across unfamiliar technology, I like to try it for myself, change something, and see if it behaves the way I expected. That curiosity takes me from exploring operating systems and networks to tinkering with [Hyprland on my Linux desktop](https://github.com/vinayak-jaybhaye/hypr-dots).
+
+I use Arch, btw!
+
 ### Selected projects
 
 - **[Gallery](https://github.com/vinayak-jaybhaye/gallery)** is a photo and video library. The browser uploads large files directly to S3 in parts, so it can skip completed parts when an upload resumes. A separate worker transcodes videos and generates thumbnails.
